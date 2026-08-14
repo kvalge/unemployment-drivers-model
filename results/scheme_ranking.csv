@@ -1,0 +1,5 @@
+scheme,n_rows,n_categories,group_partial_eta_sq,group_p_value,sex_partial_eta_sq,sex_p_value,age_partial_eta_sq,age_p_value,year_partial_eta_sq,year_p_value,group_mean_contrast_pp,contrast_label,r_squared,adj_r_squared,rmse,durbin_watson,model_f_pvalue,model_f_pvalue_hc3
+ethnicity,89,2,0.56,0.0,0.028,0.142,0.868,0.0,0.284,0.0004,4.67,Mitte-eestlased - Eestlased,0.893,0.878,2.21,1.19,9.147527014098896e-33,0.0
+marital_status,65,2,0.303,0.0,0.042,0.1348,0.868,0.0,0.408,0.0001,8.27,"Vallalised - Abielus, vabaabielus",0.932,0.918,1.64,1.38,5.772326062515526e-27,0.0
+settlement_region,92,2,0.008,0.4253,0.034,0.0977,0.872,0.0,0.313,0.0001,0.46,Maaliste asustuspiirkondade elanikud - Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,0.882,0.866,2.09,1.32,1.7271433941664535e-32,0.0
+settlement_locality,91,2,0.006,0.4932,0.034,0.1004,0.878,0.0,0.34,0.0,0.11,Maa-asulate elanikud - Linnaliste asulate elanikud,0.885,0.87,2.02,1.45,1.5438070220498818e-32,0.0

@@ -1,0 +1,81 @@
+Descriptive analysis: unemployment rate (%) by demographic cut
+Source: unemployment-drivers-model/data/processed/unemployment_data_filtered.csv
+Filtered rows: 385
+Note: age / sex / year pool all schemes (overlapping population cuts).
+      Ethnicity, marital status, locality, and region use one scheme each.
+
+========================================================================
+UNEMPLOYMENT BY AGE
+========================================================================
+age_group   age_group_label   n  mean  std  median   q1   q3  min  max
+   Y15-24 15 kuni 24 aastat 124 17.49 4.35   17.85 14.3 20.7  7.8 26.8
+   Y55-64 55 kuni 64 aastat 117  5.61 1.80    5.60  4.3  6.8  2.1 11.1
+   Y25-54 25 kuni 54 aastat 144  5.60 1.88    5.20  4.3  6.5  2.5 12.9
+
+Highest mean: 15 kuni 24 aastat (17.49%)  |  Lowest mean: 25 kuni 54 aastat (5.6%)  |  Gap: 11.89 pp
+
+========================================================================
+UNEMPLOYMENT BY SEX
+========================================================================
+sex sex_label   n  mean  std  median  q1   q3  min  max
+  M     Mehed 193  9.86 6.39     7.1 5.1 14.6  2.5 26.5
+  F    Naised 192  9.00 6.13     5.9 4.5 13.5  2.1 26.8
+
+Highest mean: Mehed (9.86%)  |  Lowest mean: Naised (9.0%)  |  Gap: 0.86 pp
+
+========================================================================
+UNEMPLOYMENT BY ETHNICITY
+========================================================================
+Subset: group_scheme == 'ethnicity'  (n=89)
+group     group_label  n  mean  std  median  q1    q3  min  max
+ NEST Mitte-eestlased 41 12.60 7.24     9.4 7.4 18.70  4.0 26.8
+  EST       Eestlased 48  7.93 5.59     5.0 4.0 12.02  2.1 22.2
+
+Highest mean: Mitte-eestlased (12.6%)  |  Lowest mean: Eestlased (7.93%)  |  Gap: 4.67 pp
+
+========================================================================
+UNEMPLOYMENT BY MARITAL STATUS
+========================================================================
+Subset: group_scheme == 'marital_status'  (n=65)
+  group          group_label  n  mean  std  median   q1    q3  min  max
+ SINGLE           Vallalised 32 13.09 6.66   11.25 7.18 20.32  4.2 24.7
+MARRIED Abielus, vabaabielus 33  4.82 1.84    4.50 3.90  5.50  2.5 13.4
+
+Highest mean: Vallalised (13.09%)  |  Lowest mean: Abielus, vabaabielus (4.82%)  |  Gap: 8.27 pp
+
+========================================================================
+UNEMPLOYMENT BY LOCALITY (settlement asula)
+========================================================================
+Subset: group_scheme == 'settlement_locality'  (n=91)
+  group                 group_label  n  mean  std  median  q1    q3  min  max
+IND_RUR        Maa-asulate elanikud 43  9.58 6.47     6.1 4.7 16.80  3.2 23.1
+IND_URB Linnaliste asulate elanikud 48  9.47 5.63     7.3 5.5 13.18  3.1 23.1
+
+Highest mean: Maa-asulate elanikud (9.58%)  |  Lowest mean: Linnaliste asulate elanikud (9.47%)  |  Gap: 0.11 pp
+
+========================================================================
+UNEMPLOYMENT BY REGION (settlement asustuspiirkond)
+========================================================================
+Subset: group_scheme == 'settlement_region'  (n=92)
+     group                                               group_label  n  mean  std  median   q1    q3  min  max
+IND_RURREG                      Maaliste asustuspiirkondade elanikud 44  9.74 6.69     6.3 4.80 15.55  2.9 25.6
+IND_URBREG Linnaliste ja väikelinnaliste asustuspiirkondade elanikud 48  9.28 5.61     6.9 5.28 12.30  3.0 22.8
+
+Highest mean: Maaliste asustuspiirkondade elanikud (9.74%)  |  Lowest mean: Linnaliste ja väikelinnaliste asustuspiirkondade elanikud (9.28%)  |  Gap: 0.46 pp
+
+========================================================================
+UNEMPLOYMENT BY YEAR
+========================================================================
+ year  n  mean  std  median   q1    q3  min  max
+ 2018 49  7.40 4.23     6.1 4.30  9.60  2.6 19.3
+ 2019 46  6.44 3.72     4.9 3.42  9.68  2.5 17.4
+ 2020 51 10.49 6.31     7.3 5.70 16.60  3.9 25.6
+ 2021 50  9.69 6.02     7.4 5.03 14.38  3.3 26.5
+ 2022 45  9.34 7.33     5.0 3.90 16.70  2.7 23.1
+ 2023 47  9.87 6.41     6.5 4.90 15.95  3.4 26.8
+ 2024 50 10.78 6.39     7.6 5.70 17.60  4.1 25.7
+ 2025 47 11.27 7.58     6.9 5.45 18.90  2.1 24.7
+
+Highest mean: 2025 (11.27%)  |  Lowest mean: 2019 (6.44%)  |  Gap: 4.83 pp
+
+Full report saved to unemployment-drivers-model/results/descriptive_analysis.txt

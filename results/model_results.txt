@@ -1,0 +1,254 @@
+
+Skipping 'citizenship': only 1 category (nothing to compare against a baseline).
+  Citizenship contrasts (Estonian vs other). Often only one level survives filtering because non-Estonian citizenship cells are suppressed - then no between-group model is identified.
+
+========================================================================
+MODEL: ethnicity
+========================================================================
+Theory:
+  Compares Estonian vs non-Estonian population groups. Theory: ethnic majority/minority gaps in unemployment often reflect language, networks, and sectoral concentration rather than settlement alone. Sex and age are controlled because youth and gender gaps can differ by ethnicity.
+
+Specification:
+  unemployment_rate ~ C(group_label) + C(sex) + C(age_group) + C(year)
+  Year handling: C(year) fixed effects absorb common macro shocks;
+  demographic coefficients are then within-year associations.
+
+Sample: n=89, group levels=2, years=[2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+--- Factor impact (Type-II ANOVA, partial eta^2) ---
+partial eta^2 ~ how much of residual variance that factor uniquely
+explains after the other terms; higher = stronger association.
+   factor  df  partial_eta_sq      F      p_value
+    group   1           0.560  97.97 2.264066e-15
+      sex   1           0.028   2.20 1.419570e-01
+age_group   2           0.868 253.35 1.354622e-34
+     year   7           0.284   4.36 4.060906e-04
+
+--- How to read sex & age in this model ---
+  Sex partial eta^2=0.028 (p=0.142): share of leftover variance tied to male/female gaps.
+  Age partial eta^2=0.868 (p=0.0): usually large - youth (15-24) rates dominate cell variance.
+  Year partial eta^2=0.284 (p=0.0004): macro time shocks; high values justify keeping year FE.
+
+--- Coefficient snapshot (pp of unemployment rate) ---
+Positive = higher unemployment vs the reference category.
+                                    coef  std_err  p_value
+C(group_label)[T.Mitte-eestlased]   5.03     0.51    0.000
+C(sex)[T.M]                         0.75     0.51    0.142
+C(age_group)[T.Y25-54]            -12.30     0.62    0.000
+C(age_group)[T.Y55-64]            -12.21     0.63    0.000
+
+Year fixed effects (vs first year in sample):
+                 coef  std_err  p_value
+C(year)[T.2019] -1.01     1.04   0.3352
+C(year)[T.2020]  2.48     0.99   0.0145
+C(year)[T.2021]  2.03     0.99   0.0440
+C(year)[T.2022]  2.13     1.07   0.0498
+C(year)[T.2023]  2.39     0.99   0.0184
+C(year)[T.2024]  3.34     0.99   0.0012
+C(year)[T.2025]  3.14     1.01   0.0027
+
+--- Group mean contrast (descriptive, not model-adjusted) ---
+  Mitte-eestlased - Eestlased: 4.67 percentage points
+
+--- Model quality ---
+  R^2=0.893  Adj.R^2=0.878  RMSE=2.21 pp
+  Model F p-value (classical)=9.148e-33
+  Model F p-value (HC3 robust)=0.0
+  Durbin-Watson=1.19 (~2 = little residual autocorrelation; <<2 may mean leftover year pattern)
+  Rule of thumb: high Adj.R^2 + low RMSE + DW near 2 => useful
+  description of these aggregate cells; still not individual-level
+  causal proof.
+
+========================================================================
+MODEL: marital_status
+========================================================================
+Theory:
+  Compares single vs married/cohabiting (widowed/divorced may be sparse). Theory: partnership often correlates with employment stability and age composition; age controls matter a lot here because singles are younger on average in the population.
+
+Specification:
+  unemployment_rate ~ C(group_label) + C(sex) + C(age_group) + C(year)
+  Year handling: C(year) fixed effects absorb common macro shocks;
+  demographic coefficients are then within-year associations.
+
+Sample: n=65, group levels=2, years=[2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+--- Factor impact (Type-II ANOVA, partial eta^2) ---
+partial eta^2 ~ how much of residual variance that factor uniquely
+explains after the other terms; higher = stronger association.
+   factor  df  partial_eta_sq      F      p_value
+    group   1           0.303  23.09 1.311786e-05
+      sex   1           0.042   2.31 1.347768e-01
+age_group   2           0.868 174.46 4.827530e-24
+     year   7           0.408   5.22 1.426504e-04
+
+--- How to read sex & age in this model ---
+  Sex partial eta^2=0.042 (p=0.1348): share of leftover variance tied to male/female gaps.
+  Age partial eta^2=0.868 (p=0.0): usually large - youth (15-24) rates dominate cell variance.
+  Year partial eta^2=0.408 (p=0.0001): macro time shocks; high values justify keeping year FE.
+
+--- Coefficient snapshot (pp of unemployment rate) ---
+Positive = higher unemployment vs the reference category.
+                               coef  std_err  p_value
+C(group_label)[T.Vallalised]   2.94     0.61   0.0000
+C(sex)[T.M]                    0.69     0.45   0.1348
+C(age_group)[T.Y25-54]       -11.43     0.61   0.0000
+C(age_group)[T.Y55-64]       -11.36     0.86   0.0000
+
+Year fixed effects (vs first year in sample):
+                 coef  std_err  p_value
+C(year)[T.2019] -0.76     0.91   0.4061
+C(year)[T.2020]  2.46     0.89   0.0077
+C(year)[T.2021]  2.10     0.91   0.0250
+C(year)[T.2022]  1.54     0.91   0.0971
+C(year)[T.2023]  1.51     0.91   0.1026
+C(year)[T.2024]  3.17     0.91   0.0010
+C(year)[T.2025]  3.47     0.91   0.0004
+
+--- Group mean contrast (descriptive, not model-adjusted) ---
+  Vallalised - Abielus, vabaabielus: 8.27 percentage points
+
+--- Model quality ---
+  R^2=0.932  Adj.R^2=0.918  RMSE=1.64 pp
+  Model F p-value (classical)=5.772e-27
+  Model F p-value (HC3 robust)=0.0
+  Durbin-Watson=1.38 (~2 = little residual autocorrelation; <<2 may mean leftover year pattern)
+  Rule of thumb: high Adj.R^2 + low RMSE + DW near 2 => useful
+  description of these aggregate cells; still not individual-level
+  causal proof.
+
+========================================================================
+MODEL: settlement_locality
+========================================================================
+Theory:
+  Compares urban vs rural *localities* (asula). Theory: rural labour markets may offer fewer jobs, but Estonia's commuting patterns can shrink raw urban-rural rate gaps once age/sex and year are held fixed.
+
+Specification:
+  unemployment_rate ~ C(group_label) + C(sex) + C(age_group) + C(year)
+  Year handling: C(year) fixed effects absorb common macro shocks;
+  demographic coefficients are then within-year associations.
+
+Sample: n=91, group levels=2, years=[2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+--- Factor impact (Type-II ANOVA, partial eta^2) ---
+partial eta^2 ~ how much of residual variance that factor uniquely
+explains after the other terms; higher = stronger association.
+   factor  df  partial_eta_sq      F      p_value
+    group   1           0.006   0.47 4.931693e-01
+      sex   1           0.034   2.76 1.004332e-01
+age_group   2           0.878 283.91 8.521306e-37
+     year   7           0.340   5.82 1.839269e-05
+
+--- How to read sex & age in this model ---
+  Sex partial eta^2=0.034 (p=0.1004): share of leftover variance tied to male/female gaps.
+  Age partial eta^2=0.878 (p=0.0): usually large - youth (15-24) rates dominate cell variance.
+  Year partial eta^2=0.34 (p=0.0): macro time shocks; high values justify keeping year FE.
+
+--- Coefficient snapshot (pp of unemployment rate) ---
+Positive = higher unemployment vs the reference category.
+                                         coef  std_err  p_value
+C(group_label)[T.Maa-asulate elanikud]  -0.32     0.46   0.4932
+C(sex)[T.M]                              0.76     0.46   0.1004
+C(age_group)[T.Y25-54]                 -11.62     0.54   0.0000
+C(age_group)[T.Y55-64]                 -11.06     0.57   0.0000
+
+Year fixed effects (vs first year in sample):
+                 coef  std_err  p_value
+C(year)[T.2019] -0.85     0.91   0.3536
+C(year)[T.2020]  2.86     0.89   0.0018
+C(year)[T.2021]  2.01     0.89   0.0261
+C(year)[T.2022]  2.40     0.91   0.0100
+C(year)[T.2023]  1.91     0.93   0.0436
+C(year)[T.2024]  3.19     0.89   0.0005
+C(year)[T.2025]  3.60     0.91   0.0002
+
+--- Group mean contrast (descriptive, not model-adjusted) ---
+  Maa-asulate elanikud - Linnaliste asulate elanikud: 0.11 percentage points
+
+--- Model quality ---
+  R^2=0.885  Adj.R^2=0.87  RMSE=2.02 pp
+  Model F p-value (classical)=1.544e-32
+  Model F p-value (HC3 robust)=0.0
+  Durbin-Watson=1.45 (~2 = little residual autocorrelation; <<2 may mean leftover year pattern)
+  Rule of thumb: high Adj.R^2 + low RMSE + DW near 2 => useful
+  description of these aggregate cells; still not individual-level
+  causal proof.
+
+========================================================================
+MODEL: settlement_region
+========================================================================
+Theory:
+  Compares urban/small-urban vs rural *settlement regions* (asustuspiirkond) - a different typology from locality, so modeled separately. Same labour-market theory as locality; expect similar small gaps if both typologies capture the same geography.
+
+Specification:
+  unemployment_rate ~ C(group_label) + C(sex) + C(age_group) + C(year)
+  Year handling: C(year) fixed effects absorb common macro shocks;
+  demographic coefficients are then within-year associations.
+
+Sample: n=92, group levels=2, years=[2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+--- Factor impact (Type-II ANOVA, partial eta^2) ---
+partial eta^2 ~ how much of residual variance that factor uniquely
+explains after the other terms; higher = stronger association.
+   factor  df  partial_eta_sq      F      p_value
+    group   1           0.008   0.64 4.253226e-01
+      sex   1           0.034   2.81 9.766725e-02
+age_group   2           0.872 271.48 2.214301e-36
+     year   7           0.313   5.22 6.279020e-05
+
+--- How to read sex & age in this model ---
+  Sex partial eta^2=0.034 (p=0.0977): share of leftover variance tied to male/female gaps.
+  Age partial eta^2=0.872 (p=0.0): usually large - youth (15-24) rates dominate cell variance.
+  Year partial eta^2=0.313 (p=0.0001): macro time shocks; high values justify keeping year FE.
+
+--- Coefficient snapshot (pp of unemployment rate) ---
+Positive = higher unemployment vs the reference category.
+                                                         coef  std_err  p_value
+C(group_label)[T.Maaliste asustuspiirkondade elanikud]   0.38     0.47   0.4253
+C(sex)[T.M]                                              0.79     0.47   0.0977
+C(age_group)[T.Y25-54]                                 -11.75     0.57   0.0000
+C(age_group)[T.Y55-64]                                 -11.30     0.58   0.0000
+
+Year fixed effects (vs first year in sample):
+                 coef  std_err  p_value
+C(year)[T.2019] -1.17     0.94   0.2134
+C(year)[T.2020]  2.87     0.92   0.0024
+C(year)[T.2021]  1.95     0.92   0.0362
+C(year)[T.2022]  1.90     0.94   0.0462
+C(year)[T.2023]  1.83     0.94   0.0538
+C(year)[T.2024]  2.57     0.92   0.0063
+C(year)[T.2025]  3.39     0.94   0.0005
+
+--- Group mean contrast (descriptive, not model-adjusted) ---
+  Maaliste asustuspiirkondade elanikud - Linnaliste ja väikelinnaliste asustuspiirkondade elanikud: 0.46 percentage points
+
+--- Model quality ---
+  R^2=0.882  Adj.R^2=0.866  RMSE=2.09 pp
+  Model F p-value (classical)=1.727e-32
+  Model F p-value (HC3 robust)=0.0
+  Durbin-Watson=1.32 (~2 = little residual autocorrelation; <<2 may mean leftover year pattern)
+  Rule of thumb: high Adj.R^2 + low RMSE + DW near 2 => useful
+  description of these aggregate cells; still not individual-level
+  causal proof.
+
+========================================================================
+SCHEME RANKING (which demographic split matters most)
+========================================================================
+             scheme  n_rows  n_categories  group_partial_eta_sq  group_p_value  sex_partial_eta_sq  age_partial_eta_sq  year_partial_eta_sq  group_mean_contrast_pp  adj_r_squared  rmse  durbin_watson
+          ethnicity      89             2                 0.560         0.0000               0.028               0.868                0.284                    4.67          0.878  2.21           1.19
+     marital_status      65             2                 0.303         0.0000               0.042               0.868                0.408                    8.27          0.918  1.64           1.38
+  settlement_region      92             2                 0.008         0.4253               0.034               0.872                0.313                    0.46          0.866  2.09           1.32
+settlement_locality      91             2                 0.006         0.4932               0.034               0.878                0.340                    0.11          0.870  2.02           1.45
+
+How to read this table
+- group_partial_eta_sq: primary ranking - unique association of the scheme's
+  group factor with unemployment after sex, age, and year FE.
+- sex_ / age_ / year_partial_eta_sq: impact of those controls in the *same*
+  model (age is often largest; year FE capture the cycle).
+- group_mean_contrast_pp: raw gap between highest- and lowest-mean group
+  (pp). Complements eta^2 with an interpretable magnitude.
+- adj_r_squared / rmse / durbin_watson: is the model a good description of
+  these cells? High Adj.R^2, low RMSE, DW near 2 => better fit.
+
+
+Saved ranking CSV to unemployment-drivers-model/results/scheme_ranking.csv
+Full text report saved to unemployment-drivers-model/results/model_results.txt

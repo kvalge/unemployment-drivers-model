@@ -1,0 +1,386 @@
+group,group_label,group_scheme,sex,sex_label,age_group,age_group_label,year,year_label,unemployment_rate
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,12.8
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,10.4
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,17.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,18.9
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,21.0
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,18.9
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,18.8
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,23.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,4.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,3.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,5.7
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,6.2
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,5.5
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,5.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,7.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,8.7
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,7.8
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,4.0
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,8.4
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,7.7
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2022,2022,6.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2023,2023,5.8
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,8.5
+IND_URB,Linnaliste asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,6.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,9.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2019,2019,11.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,17.9
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,14.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,14.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,18.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,19.4
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,18.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,5.2
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,5.1
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,6.0
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,5.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,4.8
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,6.5
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,7.9
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,7.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,4.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2019,2019,3.5
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,5.5
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,5.4
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,4.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,7.3
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,5.6
+IND_URB,Linnaliste asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2025,2025,4.5
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,10.8
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,10.5
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,16.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,16.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,21.0
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,17.0
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,19.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,21.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,3.3
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,3.4
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,6.0
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,4.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,4.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,4.5
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,5.7
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,4.3
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,5.7
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,7.3
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,6.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,7.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,5.6
+IND_RUR,Maa-asulate elanikud,settlement_locality,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,6.4
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,16.7
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2019,2019,13.8
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,20.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,16.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,23.1
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,12.1
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,18.8
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,20.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,5.1
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,4.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,6.1
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,3.5
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,3.4
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,4.9
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,5.3
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,4.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,3.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,6.2
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,5.0
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,3.6
+IND_RUR,Maa-asulate elanikud,settlement_locality,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,5.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,11.6
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,10.8
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,18.0
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,17.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,20.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,17.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,19.4
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,22.8
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,4.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,3.0
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,5.4
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,5.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,5.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,5.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,7.1
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,8.1
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,7.2
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,3.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,8.0
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,7.1
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2022,2022,6.0
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2023,2023,6.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,8.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,6.8
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,9.6
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2019,2019,11.2
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,16.7
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,14.4
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,15.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,16.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,20.2
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,17.7
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,4.8
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,4.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,5.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,5.2
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,4.6
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,6.2
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,7.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,6.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,4.8
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2019,2019,3.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,5.6
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,5.1
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,4.3
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,6.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,5.9
+IND_URBREG,Linnaliste ja väikelinnaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2025,2025,4.4
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,14.1
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,9.3
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,16.0
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,19.9
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,21.2
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,19.8
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,17.8
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,21.7
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,4.1
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,3.8
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,6.7
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,5.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,4.4
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,5.0
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,5.8
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,5.0
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,6.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,7.3
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,7.7
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,9.1
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,5.9
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,5.9
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,17.5
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,25.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,16.7
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,20.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,14.9
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,15.4
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,22.9
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,6.1
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,4.8
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,6.5
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,4.5
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,3.5
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,5.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,6.5
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,4.7
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,2.9
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2019,2019,3.1
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,6.0
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,5.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,3.6
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,4.2
+IND_RURREG,Maaliste asustuspiirkondade elanikud,settlement_region,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,4.8
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,9.0
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,7.8
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,14.3
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,14.6
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,22.2
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,16.2
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,17.0
+EST,Eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,21.1
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,3.6
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,2.9
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,5.0
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,4.2
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,3.7
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,4.3
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,5.5
+EST,Eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,6.1
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,6.4
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,4.9
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,6.9
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,8.4
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2022,2022,5.0
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2023,2023,4.4
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,5.7
+EST,Eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,6.8
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,12.0
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2019,2019,11.1
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,16.6
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,12.4
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,17.6
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,12.1
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,15.4
+EST,Eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,18.8
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,4.4
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,3.4
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,4.9
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,3.3
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,3.2
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,4.5
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,4.4
+EST,Eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,4.1
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,2.7
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2019,2019,3.1
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,4.8
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,3.7
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,2.7
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,3.4
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,4.1
+EST,Eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2025,2025,2.1
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,19.3
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,17.4
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,24.8
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,26.5
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,24.9
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,24.0
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,24.7
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,5.5
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,4.0
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,7.6
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,9.5
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,8.2
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,7.4
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,9.4
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,9.8
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,8.0
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,5.4
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,9.5
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,6.7
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2023,2023,7.8
+NEST,Mitte-eestlased,ethnicity,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,11.1
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,23.2
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,21.8
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,26.8
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,25.7
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,18.7
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,6.9
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,7.9
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,8.5
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,8.9
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,7.4
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,9.7
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,12.9
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,11.1
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,6.9
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,7.3
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,8.0
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,6.7
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,10.8
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,8.5
+NEST,Mitte-eestlased,ethnicity,F,Naised,Y55-64,55 kuni 64 aastat,2025,2025,7.4
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,10.3
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,9.8
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,16.6
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,17.9
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,20.6
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,17.7
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,18.6
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,23.1
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,3.6
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,2.9
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,5.2
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,4.8
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,4.2
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,4.9
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,6.2
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,6.9
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,6.4
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,5.0
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,6.5
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,7.8
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2022,2022,5.0
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2023,2023,4.7
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,6.5
+C_EST,Eesti kodakondsusega,citizenship,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,6.2
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,10.8
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2019,2019,11.3
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,18.8
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,13.9
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,16.7
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,15.7
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,19.9
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,19.0
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,4.3
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,3.9
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,5.4
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,3.9
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,3.9
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,4.8
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,5.2
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,4.8
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,3.2
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2019,2019,3.0
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,5.1
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,4.7
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,3.2
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,5.1
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,5.1
+C_EST,Eesti kodakondsusega,citizenship,F,Naised,Y55-64,55 kuni 64 aastat,2025,2025,2.3
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2018,2018,15.0
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2019,2019,12.1
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2020,2020,20.9
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2021,2021,20.7
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2022,2022,22.2
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2023,2023,20.7
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2024,2024,21.1
+SINGLE,Vallalised,marital_status,M,Mehed,Y15-24,15 kuni 24 aastat,2025,2025,24.7
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,7.1
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,5.1
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,9.7
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,10.0
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,7.6
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,7.2
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,10.4
+SINGLE,Vallalised,marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,10.3
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2018,2018,14.1
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2019,2019,13.2
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,21.1
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2021,2021,18.2
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2022,2022,20.1
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2023,2023,17.2
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2024,2024,20.2
+SINGLE,Vallalised,marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2025,2025,22.2
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,4.2
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,5.9
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,7.7
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,5.2
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,4.3
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,5.8
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,8.0
+SINGLE,Vallalised,marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,6.6
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2018,2018,2.6
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2019,2019,2.5
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2020,2020,3.9
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2021,2021,4.2
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2022,2022,3.8
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2023,2023,4.1
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2024,2024,4.6
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y25-54,25 kuni 54 aastat,2025,2025,4.9
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2018,2018,4.4
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2019,2019,4.1
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2020,2020,5.3
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2021,2021,4.4
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2022,2022,2.9
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2023,2023,3.6
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2024,2024,5.8
+MARRIED,"Abielus, vabaabielus",marital_status,M,Mehed,Y55-64,55 kuni 64 aastat,2025,2025,5.9
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y15-24,15 kuni 24 aastat,2020,2020,13.4
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2018,2018,5.5
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2019,2019,4.5
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2020,2020,5.7
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2021,2021,5.0
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2022,2022,4.3
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2023,2023,5.7
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2024,2024,6.6
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y25-54,25 kuni 54 aastat,2025,2025,5.9
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2018,2018,3.8
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2019,2019,3.2
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2020,2020,5.0
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2021,2021,5.8
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2022,2022,3.8
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2023,2023,4.5
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2024,2024,5.4
+MARRIED,"Abielus, vabaabielus",marital_status,F,Naised,Y55-64,55 kuni 64 aastat,2025,2025,4.0

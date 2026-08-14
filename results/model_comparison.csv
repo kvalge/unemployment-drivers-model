@@ -1,0 +1,7 @@
+model,label,formula,n,df_model,r_squared,adj_r_squared,aic,bic,rmse,delta_adj_r2_vs_M1,delta_aic_vs_M1,lr_f_pvalue_vs_M1
+M1,baseline (year only),unemployment_rate ~ C(year),154,7,0.0629,0.018,1023.92,1048.22,6.382,0.0,-0.0,
+M2,year + sex,unemployment_rate ~ C(year) + C(sex),154,8,0.0682,0.0167,1025.06,1052.39,6.364,-0.0013,1.14,0.368295
+M3,year + age,unemployment_rate ~ C(year) + C(age_group),154,9,0.8057,0.7936,785.62,815.99,2.906,0.7756,-238.3,0.0
+M4,year + ethnicity,"unemployment_rate ~ C(year) + C(ethnicity, Treatment(reference='N/A'))",154,9,0.1358,0.0818,1015.45,1045.82,6.129,0.0638,-8.47,0.002941
+M5,year + marital_status,"unemployment_rate ~ C(year) + C(marital_status, Treatment(reference='N/A'))",154,9,0.2373,0.1897,996.21,1026.58,5.758,0.1717,-27.71,0.0
+M6,year + age + sex + ethnicity + marital_status,"unemployment_rate ~ C(year) + C(age_group) + C(sex) + C(ethnicity, Treatment(reference='N/A')) + C(marital_status, Treatment(reference='N/A'))",154,13,0.9076,0.899,679.11,721.63,2.004,0.881,-344.81,0.0
